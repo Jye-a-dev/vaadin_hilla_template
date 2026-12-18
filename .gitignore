@@ -1,0 +1,26 @@
+# Environment
+.env
+.env*.local
+!.env.example
+
+# Build & Dependencies
+target/
+dist/
+node_modules/
+src/main/frontend/generated/
+frontend/generated/
+src/main/bundles/
+vaadin-stats.json
+
+# IDE
+.idea/
+*.iml
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
